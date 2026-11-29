@@ -5,8 +5,16 @@
     <link>https://etimmyqq-lab.github.io/</link>
     <description>昆廷老師教企業主用AI工具做決策，也拿易經卦牌來問方向。兩件事他一起做了好幾年，客戶說做完之後看事情不一樣了。</description>
     <language>zh-Hant</language>
-    <lastBuildDate>Sat, 28 Nov 2026 08:33:22 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 08:33:41 +0800</lastBuildDate>
     <atom:link href="https://etimmyqq-lab.github.io/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>標題很像，問題通常在素材不在腦袋</title>
+      <link>https://etimmyqq-lab.github.io/articles/2026-11-29-3dcd06f9.html</link>
+      <guid isPermaLink="true">https://etimmyqq-lab.github.io/articles/2026-11-29-3dcd06f9.html</guid>
+      <pubDate>Sun, 29 Nov 2026 08:00:00 +0800</pubDate>
+      <description>她一次跟 ChatGPT 要 20 個標題，拿回來的 20 個裡面有 17 個長得一樣：不是「XX 的五個關鍵」，就是「為什麼你的 XX 總是失敗」。十一月十八…</description>
+      <category>ChatGPT 教學</category>
+    </item>
     <item>
       <title>他第一次寫的 prompt</title>
       <link>https://etimmyqq-lab.github.io/articles/2026-11-28-c49f12af.html</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 30 Oct 2026 08:00:00 +0800</pubDate>
       <description>十月九號下午，新竹一家做精密螺絲的工廠，二代接班人把一份 28 頁的 PDF 推到我面前。他花了兩個禮拜，把關稅級距、泰國當地工資、三家主要客戶的交期條件全部整…</description>
       <category>中小企業數位轉型</category>
-    </item>
-    <item>
-      <title>把「該不該」換成「會改變什麼」</title>
-      <link>https://etimmyqq-lab.github.io/articles/2026-10-29-8ef66c05.html</link>
-      <guid isPermaLink="true">https://etimmyqq-lab.github.io/articles/2026-10-29-8ef66c05.html</guid>
-      <pubDate>Thu, 29 Oct 2026 08:00:00 +0800</pubDate>
-      <description>十月十八號下午，彰化一家做織帶代工的工廠。老闆把越南客戶的詢價單整段貼進對話框，最後打了一句「這張單我該不該接」。AI 回他建議接，理由是毛利率 18.4%，比…</description>
-      <category>Gemini 教學</category>
     </item>
   </channel>
 </rss>

@@ -14,6 +14,14 @@
 
 ## 全部文章
 
+### 標題很像，問題通常在素材不在腦袋
+
+URL: https://etimmyqq-lab.github.io/articles/2026-11-29-3dcd06f9.html
+主題: ChatGPT 教學
+日期: 2026-11-29
+
+她一次跟 ChatGPT 要 20 個標題，拿回來的 20 個裡面有 17 個長得一樣：不是「XX 的五個關鍵」，就是「為什麼你的 XX 總是失敗」。十一月十八…
+
 ### 他第一次寫的 prompt
 
 URL: https://etimmyqq-lab.github.io/articles/2026-11-28-c49f12af.html
