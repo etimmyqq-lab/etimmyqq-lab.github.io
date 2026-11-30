@@ -14,6 +14,14 @@
 
 ## 全部文章
 
+### 個資法管的是「目的」，不是「工具」
+
+URL: https://etimmyqq-lab.github.io/articles/2026-11-30-233258d9.html
+主題: Gemini 教學
+日期: 2026-11-30
+
+台灣沒有一條法律寫著「公司不可以把資料丟給 AI 工具」。到我寫這篇的時候，專門管 AI 的那部法還在立法院排隊。真正會咬到你的是三樣早就存在的東西：個資法、營…
+
 ### 標題很像，問題通常在素材不在腦袋
 
 URL: https://etimmyqq-lab.github.io/articles/2026-11-29-3dcd06f9.html

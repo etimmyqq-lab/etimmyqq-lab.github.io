@@ -5,8 +5,16 @@
     <link>https://etimmyqq-lab.github.io/</link>
     <description>昆廷老師教企業主用AI工具做決策，也拿易經卦牌來問方向。兩件事他一起做了好幾年，客戶說做完之後看事情不一樣了。</description>
     <language>zh-Hant</language>
-    <lastBuildDate>Sun, 29 Nov 2026 08:33:41 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 08:34:18 +0800</lastBuildDate>
     <atom:link href="https://etimmyqq-lab.github.io/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>個資法管的是「目的」，不是「工具」</title>
+      <link>https://etimmyqq-lab.github.io/articles/2026-11-30-233258d9.html</link>
+      <guid isPermaLink="true">https://etimmyqq-lab.github.io/articles/2026-11-30-233258d9.html</guid>
+      <pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate>
+      <description>台灣沒有一條法律寫著「公司不可以把資料丟給 AI 工具」。到我寫這篇的時候，專門管 AI 的那部法還在立法院排隊。真正會咬到你的是三樣早就存在的東西：個資法、營…</description>
+      <category>Gemini 教學</category>
+    </item>
     <item>
       <title>標題很像，問題通常在素材不在腦袋</title>
       <link>https://etimmyqq-lab.github.io/articles/2026-11-29-3dcd06f9.html</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 31 Oct 2026 08:00:00 +0800</pubDate>
       <description>十月十二號晚上課後，一位做訂製窗簾的老闆留下來，說他手機裡那個 AI 助理裝好三個禮拜，只打開過一次。</description>
       <category>Gemini 教學</category>
-    </item>
-    <item>
-      <title>衝突本身就是資料</title>
-      <link>https://etimmyqq-lab.github.io/articles/2026-10-30-eab71862.html</link>
-      <guid isPermaLink="true">https://etimmyqq-lab.github.io/articles/2026-10-30-eab71862.html</guid>
-      <pubDate>Fri, 30 Oct 2026 08:00:00 +0800</pubDate>
-      <description>十月九號下午，新竹一家做精密螺絲的工廠，二代接班人把一份 28 頁的 PDF 推到我面前。他花了兩個禮拜，把關稅級距、泰國當地工資、三家主要客戶的交期條件全部整…</description>
-      <category>中小企業數位轉型</category>
     </item>
   </channel>
 </rss>
