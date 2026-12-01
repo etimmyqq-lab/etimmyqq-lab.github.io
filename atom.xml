@@ -4,9 +4,17 @@
   <link href="https://etimmyqq-lab.github.io/atom.xml" rel="self"/>
   <link href="https://etimmyqq-lab.github.io/"/>
   <id>https://etimmyqq-lab.github.io/</id>
-  <updated>2026-11-30T00:34:18.077462+00:00</updated>
+  <updated>2026-12-01T00:33:07.213833+00:00</updated>
   <subtitle>昆廷老師教企業主用AI工具做決策，也拿易經卦牌來問方向。兩件事他一起做了好幾年，客戶說做完之後看事情不一樣了。</subtitle>
   <author><name>昆廷老師</name></author>
+  <entry>
+    <title>不是主題被封鎖，是句型被認出來</title>
+    <link href="https://etimmyqq-lab.github.io/articles/2026-12-01-fbf616ad.html"/>
+    <id>https://etimmyqq-lab.github.io/articles/2026-12-01-fbf616ad.html</id>
+    <updated>2026-12-01T08:00:00+08:00</updated>
+    <summary>同一個問題他問了四次，被拒答三次。第四次我們只在句子前面多打了 26 個字，他就拿到想要的東西了。</summary>
+    <category term="Claude 教學"/>
+  </entry>
   <entry>
     <title>個資法管的是「目的」，不是「工具」</title>
     <link href="https://etimmyqq-lab.github.io/articles/2026-11-30-233258d9.html"/>
@@ -238,13 +246,5 @@
     <updated>2026-11-01T08:00:00+08:00</updated>
     <summary>十月二十三號上午，桃園一家做汽車零件模具的廠商，財務主管把一張列印出來的帳單推到我面前。三萬七千四百元，收款方寫著 Anthropic。她問我：這是什麼軟體，一…</summary>
     <category term="Claude Code 教學"/>
-  </entry>
-  <entry>
-    <title>你真正缺的不是更準的 AI，是一個驗證的動作</title>
-    <link href="https://etimmyqq-lab.github.io/articles/2026-10-31-0d5cbc8c.html"/>
-    <id>https://etimmyqq-lab.github.io/articles/2026-10-31-0d5cbc8c.html</id>
-    <updated>2026-10-31T08:00:00+08:00</updated>
-    <summary>十月十二號晚上課後，一位做訂製窗簾的老闆留下來，說他手機裡那個 AI 助理裝好三個禮拜，只打開過一次。</summary>
-    <category term="Gemini 教學"/>
   </entry>
 </feed>
