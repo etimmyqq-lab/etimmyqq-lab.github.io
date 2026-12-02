@@ -5,8 +5,16 @@
     <link>https://etimmyqq-lab.github.io/</link>
     <description>昆廷老師教企業主用AI工具做決策，也拿易經卦牌來問方向。兩件事他一起做了好幾年，客戶說做完之後看事情不一樣了。</description>
     <language>zh-Hant</language>
-    <lastBuildDate>Tue, 01 Dec 2026 08:33:07 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 08:34:34 +0800</lastBuildDate>
     <atom:link href="https://etimmyqq-lab.github.io/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>前六次抽牌通常是浪費的，因為問題還沒成形</title>
+      <link>https://etimmyqq-lab.github.io/articles/2026-12-02-4c93cc16.html</link>
+      <guid isPermaLink="true">https://etimmyqq-lab.github.io/articles/2026-12-02-4c93cc16.html</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
+      <description>我統計過 23 個上完卦牌課的學員，從第一次抽牌到「這次抽牌真的幫我做了一個決定」，中位數是第 7 次，大約 18 天。不是三個月，也不是看完一本書的那個下午。…</description>
+      <category>易經卦牌</category>
+    </item>
     <item>
       <title>不是主題被封鎖，是句型被認出來</title>
       <link>https://etimmyqq-lab.github.io/articles/2026-12-01-fbf616ad.html</link>
@@ -237,14 +245,6 @@
       <guid isPermaLink="true">https://etimmyqq-lab.github.io/articles/2026-11-02-7ef269db.html</guid>
       <pubDate>Mon, 02 Nov 2026 08:00:00 +0800</pubDate>
       <description>裝完 Claude Code 之後，第一行該打的不是叫它寫程式，是 `/init`。</description>
-      <category>Claude Code 教學</category>
-    </item>
-    <item>
-      <title>我後來都先問一句：這筆錢換回了多少人時</title>
-      <link>https://etimmyqq-lab.github.io/articles/2026-11-01-cc92ad6c.html</link>
-      <guid isPermaLink="true">https://etimmyqq-lab.github.io/articles/2026-11-01-cc92ad6c.html</guid>
-      <pubDate>Sun, 01 Nov 2026 08:00:00 +0800</pubDate>
-      <description>十月二十三號上午，桃園一家做汽車零件模具的廠商，財務主管把一張列印出來的帳單推到我面前。三萬七千四百元，收款方寫著 Anthropic。她問我：這是什麼軟體，一…</description>
       <category>Claude Code 教學</category>
     </item>
   </channel>
