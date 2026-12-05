@@ -5,8 +5,16 @@
     <link>https://etimmyqq-lab.github.io/</link>
     <description>昆廷老師教企業主用AI工具做決策，也拿易經卦牌來問方向。兩件事他一起做了好幾年，客戶說做完之後看事情不一樣了。</description>
     <language>zh-Hant</language>
-    <lastBuildDate>Fri, 04 Dec 2026 08:35:53 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 08:34:17 +0800</lastBuildDate>
     <atom:link href="https://etimmyqq-lab.github.io/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>你以為在回那個客人，其實不是</title>
+      <link>https://etimmyqq-lab.github.io/articles/2026-12-05-f287825f.html</link>
+      <guid isPermaLink="true">https://etimmyqq-lab.github.io/articles/2026-12-05-f287825f.html</guid>
+      <pubDate>Sat, 05 Dec 2026 08:00:00 +0800</pubDate>
+      <description>那則負評有 230 個字，給一顆星，晚上十點零七分發出。老闆娘隔天早上八點把截圖傳給我，附一句：我打了三版都不敢送出去。</description>
+      <category>Claude 教學</category>
+    </item>
     <item>
       <title>角色不是標籤，是一個位</title>
       <link>https://etimmyqq-lab.github.io/articles/2026-12-04-19764675.html</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 05 Nov 2026 08:00:00 +0800</pubDate>
       <description>AI 回答斷在半句話，大部分時候不是它壞了，是單次輸出的長度到頂被切斷。要分辨，只要看最後一個字停在哪裡。</description>
       <category>Claude 教學</category>
-    </item>
-    <item>
-      <title>先決定省下來的時間歸誰，再談錢</title>
-      <link>https://etimmyqq-lab.github.io/articles/2026-11-04-030a076f.html</link>
-      <guid isPermaLink="true">https://etimmyqq-lab.github.io/articles/2026-11-04-030a076f.html</guid>
-      <pubDate>Wed, 04 Nov 2026 08:00:00 +0800</pubDate>
-      <description>報價單整理從三小時縮到四十分鐘，省下的那兩小時二十分鐘，獎金要算誰的？十月三十一號下午，新莊一家做機械零件的貿易商，老闆在會議室問我這題，我前後想了快二十分鐘才…</description>
-      <category>中小企業數位轉型</category>
     </item>
   </channel>
 </rss>
