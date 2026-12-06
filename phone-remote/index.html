@@ -23,6 +23,7 @@ h1{font-size:30px;line-height:1.3;margin:0 0 6px;color:var(--blue)}
 h2{font-size:22px;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid var(--line);color:var(--blue);scroll-margin-top:16px}
 h3{font-size:18px;margin:24px 0 8px}
 figure.arch{margin:0;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}figure.arch svg{display:block;width:100%;height:auto}
+.home{display:inline-block;margin:0 0 18px;padding:8px 16px;border-radius:99px;background:var(--blue);color:#fff;text-decoration:none;font-size:15px;font-weight:700}.home:hover{background:#163a6a}.home:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
 .hero{display:block;width:100%;height:auto;max-width:560px;margin:0 auto;border-radius:14px;box-shadow:0 6px 24px -10px #0003}
 nav{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 20px;margin:28px 0 0}
 nav b{display:block;margin-bottom:4px}
@@ -46,11 +47,12 @@ tr:last-child td{border-bottom:0}
 kbd{font:14px Consolas,monospace;background:#fff;border:1px solid #c9d0d8;border-bottom-width:2px;border-radius:5px;padding:1px 6px}
 code{font:15px Consolas,monospace;background:#eef2f6;border-radius:4px;padding:1px 5px}
 footer{margin-top:48px;color:var(--muted);font-size:14px}
-@media print{body{background:#fff}nav{display:none}h2{break-after:avoid}ol.steps>li,.way,table{break-inside:avoid}}
+@media print{body{background:#fff}nav,.home{display:none}h2{break-after:avoid}ol.steps>li,.way,table{break-inside:avoid}}
 </style>
 </head>
 <body>
 <main>
+<a class="home" href="https://etimmyqq-lab.github.io/">← 回到首頁</a>
 <h1>手機遙控工具 使用說明</h1>
 <p class="lead">用筆電或另一支手機，無線遙控遠處正在播影片的 Android 手機：看畫面、點擊、調音量。所有裝置要連同一個 Wi‑Fi。</p>
 
@@ -170,7 +172,7 @@ footer{margin-top:48px;color:var(--muted);font-size:14px}
 <tr><td>換了 Wi‑Fi</td><td>重新執行 <span class="file">配對手機.bat</span>。</td></tr>
 </table>
 
-<footer>使用的開源工具：<a href="https://github.com/Genymobile/scrcpy">scrcpy</a>（Apache 2.0）、<a href="https://github.com/NetrisTV/ws-scrcpy">ws-scrcpy</a>（MIT）。</footer>
+<footer><a class="home" href="https://etimmyqq-lab.github.io/">← 回到首頁</a><br>使用的開源工具：<a href="https://github.com/Genymobile/scrcpy">scrcpy</a>（Apache 2.0）、<a href="https://github.com/NetrisTV/ws-scrcpy">ws-scrcpy</a>（MIT）。</footer>
 </main>
 </body>
 </html>
