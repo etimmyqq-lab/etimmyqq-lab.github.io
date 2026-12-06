@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>手機遙控工具 使用說明：用筆電或手機無線遙控 Android 手機</title>
+<meta name="description" content="用筆電或另一支手機，在同一個 Wi-Fi 內無線遙控 Android 手機：scrcpy 看畫面操作、開機自動開無線偵錯、瀏覽器遙控按鈕、永遠橫向、藍牙連線。附架構圖與一步一步的設定教學。">
+<link rel="canonical" href="https://etimmyqq-lab.github.io/phone-remote/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="手機遙控工具 使用說明：用筆電或手機無線遙控 Android 手機">
+<meta property="og:description" content="一支舊手機變成遠端影片播放站：scrcpy、自製 APK、網頁遙控，同一個 Wi-Fi 內筆電或手機都能遙控。">
+<meta property="og:image" content="https://etimmyqq-lab.github.io/phone-remote/highlights.jpg">
+<meta property="og:url" content="https://etimmyqq-lab.github.io/phone-remote/">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"手機遙控工具 使用說明：用筆電或手機無線遙控 Android 手機","description":"用 scrcpy、自製 APK 與網頁遙控，在同一個 Wi-Fi 內用筆電或另一支手機遙控 Android 手機的架構與設定教學。","image":"https://etimmyqq-lab.github.io/phone-remote/highlights.jpg","inLanguage":"zh-Hant","datePublished":"2026-12-06","author":{"@type":"Person","name":"昆廷老師","url":"https://etimmyqq-lab.github.io/"},"mainEntityOfPage":"https://etimmyqq-lab.github.io/phone-remote/"}</script>
+<style>
+:root{--ink:#14233b;--muted:#5a6578;--line:#dfe4ea;--bg:#f6f8fa;--card:#fff;--blue:#1f4e8c;--teal:#127a72;--tealbg:#e6f3f1}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 "Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+main{max-width:780px;margin:0 auto;padding:32px 20px 64px}
+h1{font-size:30px;line-height:1.3;margin:0 0 6px;color:var(--blue)}
+.lead{color:var(--muted);margin:0 0 24px}
+h2{font-size:22px;margin:44px 0 12px;padding-bottom:6px;border-bottom:2px solid var(--line);color:var(--blue);scroll-margin-top:16px}
+h3{font-size:18px;margin:24px 0 8px}
+figure.arch{margin:0;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}figure.arch svg{display:block;width:100%;height:auto}
+.hero{display:block;width:100%;height:auto;max-width:560px;margin:0 auto;border-radius:14px;box-shadow:0 6px 24px -10px #0003}
+nav{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 20px;margin:28px 0 0}
+nav b{display:block;margin-bottom:4px}
+nav ol{margin:0;padding-left:22px;columns:2;column-gap:28px}
+nav a{color:var(--blue);text-decoration:none}
+nav a:hover{text-decoration:underline}
+ol.steps{list-style:none;counter-reset:s;padding:0;margin:0}
+ol.steps>li{counter-increment:s;position:relative;padding:12px 16px 12px 56px;background:var(--card);border:1px solid var(--line);border-radius:12px;margin:0 0 10px}
+ol.steps>li::before{content:counter(s);position:absolute;left:16px;top:12px;width:28px;height:28px;border-radius:50%;background:var(--blue);color:#fff;font-weight:700;font-size:15px;display:flex;align-items:center;justify-content:center}
+.file{font-weight:700;color:var(--teal)}
+.note{background:var(--tealbg);border-left:4px solid var(--teal);border-radius:8px;padding:10px 16px;margin:14px 0}
+.warn{background:#fff6e5;border-left:4px solid #d08a00;border-radius:8px;padding:10px 16px;margin:14px 0}
+.ways{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.way{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px 18px 12px}
+.way h3{margin-top:12px}
+.tag{display:inline-block;font-size:13px;padding:1px 10px;border-radius:99px;background:var(--tealbg);color:var(--teal);margin-left:6px;vertical-align:2px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:#eef2f6;font-size:15px}
+tr:last-child td{border-bottom:0}
+kbd{font:14px Consolas,monospace;background:#fff;border:1px solid #c9d0d8;border-bottom-width:2px;border-radius:5px;padding:1px 6px}
+code{font:15px Consolas,monospace;background:#eef2f6;border-radius:4px;padding:1px 5px}
+footer{margin-top:48px;color:var(--muted);font-size:14px}
+@media print{body{background:#fff}nav{display:none}h2{break-after:avoid}ol.steps>li,.way,table{break-inside:avoid}}
+</style>
+</head>
+<body>
+<main>
+<h1>手機遙控工具 使用說明</h1>
+<p class="lead">用筆電或另一支手機，無線遙控遠處正在播影片的 Android 手機：看畫面、點擊、調音量。所有裝置要連同一個 Wi‑Fi。</p>
+
+<img class="hero" src="highlights.jpg" width="1024" height="1536" alt="運用亮點：一支舊手機，變成遠端影片播放站。開機全自動、筆電遙控、手機看畫面遙控、免開筆電按鈕、永遠橫向、只限家裡 Wi‑Fi">
+
+<nav aria-label="目錄"><b>目錄</b><ol>
+<li><a href="#arch">系統架構</a></li>
+<li><a href="#prep">準備（只做一次）</a></li>
+<li><a href="#pair">第一次配對</a></li>
+<li><a href="#daily">每天用筆電遙控</a></li>
+<li><a href="#app">桌面 App 與藍牙</a></li>
+<li><a href="#phone">用另一支手機遙控</a></li>
+<li><a href="#landscape">永遠橫向</a></li>
+<li><a href="#help">找不到手機怎麼辦</a></li>
+</ol></nav>
+
+<h2 id="arch">系統架構</h2>
+<p>筆電透過 adb 無線偵錯控制手機（要先配對）；另一支手機的方式 A 經筆電的金鑰閘道轉進同一條通道，方式 B 則直接連到手機 App 內的按鈕網頁。</p>
+<figure class="arch">
+<svg viewBox="0 0 760 476" role="img" aria-label="系統架構：所有遙控都要經過配對或金鑰，才進得了被控手機" font-family="Microsoft JhengHei, Noto Sans TC, sans-serif" font-size="13">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8a94a3"/></marker></defs>
+<text x="16" y="30" font-size="15" font-weight="700" fill="#14233b">所有遙控都要經過配對或金鑰，才進得了被控手機</text>
+<text x="16" y="52" font-size="11.5" fill="#5a6578">藍框＝要配對或金鑰才放行的關卡，全部在同一個家裡 Wi-Fi 內</text>
+<g fill="#eef2f6" stroke="#c9d0d8"><rect x="16" y="70" width="176" height="374" rx="8"/><rect x="204" y="70" width="344" height="194" rx="8"/><rect x="562" y="70" width="176" height="374" rx="8"/></g>
+<g font-weight="700" fill="#14233b"><text x="32" y="92">另一支手機</text><text x="220" y="92">筆電</text><text x="578" y="92">被控手機</text></g>
+<g fill="none" stroke="#8a94a3" stroke-width="1.25" marker-end="url(#arrow)"><path d="M176 130H220"/><path d="M364 130H388"/><path d="M460 158V192"/><path d="M364 220H388"/><path d="M532 220H578"/><path d="M650 158V192"/><path d="M650 282V248"/><path d="M176 400H578"/></g>
+<g fill="#fff" stroke="#8a94a3" stroke-width="1.25"><rect x="32" y="102" width="144" height="56" rx="8"/><rect x="32" y="372" width="144" height="56" rx="8"/><rect x="388" y="102" width="144" height="56" rx="8"/><rect x="220" y="192" width="144" height="56" rx="8"/><rect x="388" y="192" width="144" height="56" rx="8"/><rect x="578" y="102" width="144" height="56" rx="8"/><rect x="578" y="282" width="144" height="56" rx="8"/></g>
+<g fill="#dde6f2" stroke="#1f4e8c" stroke-width="2"><rect x="220" y="102" width="144" height="56" rx="8"/><rect x="578" y="192" width="144" height="56" rx="8"/><rect x="578" y="372" width="144" height="56" rx="8"/></g>
+<g text-anchor="middle" font-weight="700" fill="#14233b">
+<text x="104" y="126">瀏覽器（方式 A）</text><text x="104" y="396">瀏覽器（方式 B）</text>
+<text x="292" y="126">金鑰閘道 :8010</text><text x="460" y="126">ws-scrcpy :8011</text>
+<text x="292" y="216">連手機.bat／App</text><text x="460" y="216">adb</text>
+<text x="650" y="126">開機自動</text><text x="650" y="216">無線偵錯</text><text x="650" y="306">自動允許服務</text><text x="650" y="396">按鈕網頁 :8765</text>
+</g>
+<g text-anchor="middle" font-size="11.5" fill="#5a6578">
+<text x="104" y="146">看畫面、直接點滑</text><text x="104" y="416">按鈕，免開筆電</text>
+<text x="292" y="146">檢查網址金鑰</text><text x="460" y="146">只聽本機，畫面轉網頁</text>
+<text x="292" y="236">scrcpy 視窗、滑鼠操作</text><text x="460" y="236">mDNS 自動找手機</text>
+<text x="650" y="146">開偵錯、滑開鎖定</text><text x="650" y="236">TLS 加密，需配對</text><text x="650" y="326">按允許＋永遠橫向</text><text x="650" y="416">金鑰；音量、播放、螢幕</text>
+<text x="377" y="392">帶金鑰的網址，直接連手機</text>
+</g>
+<text x="658" y="269" font-size="11.5" fill="#5a6578">按允許</text>
+</svg>
+</figure>
+
+<h2 id="prep">準備：手機打開無線偵錯（只做一次）</h2>
+<ol class="steps">
+<li>手機：設定 › 關於手機 › 連點「版本號碼」7 下，開啟開發人員選項。</li>
+<li>設定 › 系統 › 開發人員選項 › 打開「<b>無線偵錯</b>」（Android 11 以上）。</li>
+<li>筆電的 Wi‑Fi 設成「<b>私人網路</b>」：設定 › 網路和網際網路 › Wi‑Fi › 你的網路 › 網路設定檔類型 › 私人。</li>
+</ol>
+
+<h2 id="pair">第一次配對（只要做一次）</h2>
+<p>在筆電雙擊 <span class="file">配對手機.bat</span>，照視窗提示做：</p>
+<ol class="steps">
+<li>手機點進「無線偵錯」›「使用配對碼配對裝置」。</li>
+<li>把配對視窗上的「IP:埠號」輸入筆電視窗，按 Enter。</li>
+<li>輸入 6 位數配對碼，按 Enter（約一分鐘過期，要快）。</li>
+<li>回到「無線偵錯」主畫面，輸入最上面的「IP:埠號」，按 Enter。</li>
+<li>程式會順便安裝「<b>自動無線偵錯</b>」App。之後手機重開機，會自己打開無線偵錯、滑開鎖定畫面，並在指定的家用 Wi‑Fi 上自動按「允許」，全程不用碰手機。</li>
+</ol>
+<div class="warn">螢幕鎖定若設了密碼或圖形，開機後要自己解鎖一次；只用滑動解鎖才能全自動。</div>
+
+<h2 id="daily">每天用筆電遙控</h2>
+<p>雙擊 <span class="file">連手機.bat</span>，會自動找到手機（不用輸入 IP），手機畫面出現在筆電視窗裡，用滑鼠操作。</p>
+<h3>快捷鍵（先點一下手機視窗再按）</h3>
+<table>
+<tr><th>按鍵</th><th>作用</th></tr>
+<tr><td><kbd>Alt</kbd> + <kbd>↑</kbd> / <kbd>↓</kbd></td><td>音量大／小</td></tr>
+<tr><td>滑鼠右鍵</td><td>返回</td></tr>
+<tr><td>滑鼠中鍵</td><td>回主畫面</td></tr>
+<tr><td><kbd>Alt</kbd> + <kbd>P</kbd></td><td>手機螢幕開／關</td></tr>
+</table>
+<p class="note"><kbd>Alt</kbd> 沒反應時，改按左邊的 <kbd>Windows</kbd> 鍵。</p>
+
+<h2 id="app">桌面 App「手機遙控器」與藍牙</h2>
+<p>裝在 Claude 桌面版的「手機遙控器」是一個按鈕版的遙控器：連線燈號、開啟手機畫面、音量、播放／暫停、倒轉、快轉、返回、主畫面、喚醒螢幕。</p>
+<h3>藍牙裝置</h3>
+<ol class="steps">
+<li>點「藍牙裝置」展開，按「藍牙開」打開手機藍牙。</li>
+<li>第一次用：按「配對新裝置」，會打開手機畫面，在上面點要配對的裝置（裝置要先進入配對模式）。</li>
+<li>之後：清單裡按裝置名稱就會自動連線，連好會回到原本的畫面。</li>
+</ol>
+
+<h2 id="phone">用另一支手機遙控</h2>
+<p>兩種方式都只在同一個 Wi‑Fi 裡能用。網址裡含一組金鑰，<b>不要傳給別人</b>。</p>
+<div class="ways">
+<div class="way">
+<h3>方式 A：看畫面直接操作<span class="tag">筆電要開著</span></h3>
+<ol>
+<li>筆電雙擊 <span class="file">手機網頁遙控.bat</span>（筆電要裝 Node.js）。</li>
+<li>視窗會顯示網址，例如 <code>http://筆電IP:8010/?k=…</code>，用另一支手機的瀏覽器打開。</li>
+<li>點手機名稱旁的「WebCodecs」，就能看到即時畫面，直接點、滑。</li>
+<li>關掉 bat 視窗就停止。</li>
+</ol>
+</div>
+<div class="way">
+<h3>方式 B：遙控按鈕<span class="tag">免開筆電</span></h3>
+<ol>
+<li>在被控手機打開「自動無線偵錯」App，畫面下方有「另一支手機的遙控網址」，例如 <code>http://手機IP:8765/?k=…</code>。</li>
+<li>用另一支手機的瀏覽器打開並加入書籤。</li>
+<li>可以調音量、靜音、播放／暫停、上一個／下一個、返回、主畫面、開關螢幕。</li>
+</ol>
+</div>
+</div>
+<p class="note">手機 IP 每次開機可能會變。方式 B 的書籤打不開時，回 App 看新網址；想永久固定，可以在路由器替這支手機保留固定 IP。</p>
+
+<h2 id="landscape">永遠橫向</h2>
+<p>在被控手機打開「自動無線偵錯」App，打開「<b>永遠橫向（所有 App）</b>」。所有 App（包括桌面）都會保持橫向，重開機也會保持；關掉開關就恢復正常。</p>
+
+<h2 id="help">找不到手機怎麼辦</h2>
+<table>
+<tr><th>狀況</th><th>處理方式</th></tr>
+<tr><td>筆電找不到手機</td><td>確認筆電 Wi‑Fi 是「私人網路」；或在手機的「自動無線偵錯」App 按「立即開啟無線偵錯」。</td></tr>
+<tr><td>重開機後沒自動連上</td><td>看手機是否停在密碼畫面或「允許無線偵錯」對話框；確認 設定 › 無障礙 裡「自動允許無線偵錯」是開著的。</td></tr>
+<tr><td>方式 A 畫面全黑</td><td>手機螢幕關著，按右側電源鍵，或用方式 B 的「亮螢幕」。</td></tr>
+<tr><td>換了 Wi‑Fi</td><td>重新執行 <span class="file">配對手機.bat</span>。</td></tr>
+</table>
+
+<footer>使用的開源工具：<a href="https://github.com/Genymobile/scrcpy">scrcpy</a>（Apache 2.0）、<a href="https://github.com/NetrisTV/ws-scrcpy">ws-scrcpy</a>（MIT）。</footer>
+</main>
+</body>
+</html>
