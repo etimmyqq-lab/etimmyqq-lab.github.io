@@ -5,8 +5,16 @@
     <link>https://etimmyqq-lab.github.io/</link>
     <description>昆廷老師教企業主用AI工具做決策，也拿易經卦牌來問方向。兩件事他一起做了好幾年，客戶說做完之後看事情不一樣了。</description>
     <language>zh-Hant</language>
-    <lastBuildDate>Sat, 05 Dec 2026 08:34:17 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 08:33:15 +0800</lastBuildDate>
     <atom:link href="https://etimmyqq-lab.github.io/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>為什麼是蒙卦，不是乾卦</title>
+      <link>https://etimmyqq-lab.github.io/articles/2026-12-06-a01f7c52.html</link>
+      <guid isPermaLink="true">https://etimmyqq-lab.github.io/articles/2026-12-06-a01f7c52.html</guid>
+      <pubDate>Sun, 06 Dec 2026 08:00:00 +0800</pubDate>
+      <description>十一月二十八號上午十點半，新竹湖口一家做精密模具的工廠，52 個人。老闆今年 58 歲，六張卦牌攤在會議桌上，他抽到蒙卦，看了大概三秒，說了一句：「這張是不是在…</description>
+      <category>易經卦牌</category>
+    </item>
     <item>
       <title>你以為在回那個客人，其實不是</title>
       <link>https://etimmyqq-lab.github.io/articles/2026-12-05-f287825f.html</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 06 Nov 2026 08:00:00 +0800</pubDate>
       <description>文案讀起來像 AI，九成的原因不是它用了什麼詞，是整段話裡面一個具體的東西都沒有。</description>
       <category>Gemini 教學</category>
-    </item>
-    <item>
-      <title>兩種停，處理方法完全不一樣</title>
-      <link>https://etimmyqq-lab.github.io/articles/2026-11-05-0fd43a31.html</link>
-      <guid isPermaLink="true">https://etimmyqq-lab.github.io/articles/2026-11-05-0fd43a31.html</guid>
-      <pubDate>Thu, 05 Nov 2026 08:00:00 +0800</pubDate>
-      <description>AI 回答斷在半句話，大部分時候不是它壞了，是單次輸出的長度到頂被切斷。要分辨，只要看最後一個字停在哪裡。</description>
-      <category>Claude 教學</category>
     </item>
   </channel>
 </rss>
