@@ -14,6 +14,14 @@
 
 ## 全部文章
 
+### 第十一天回本那家,其實最沒代表性
+
+URL: https://etimmyqq-lab.github.io/articles/2026-12-07-04daf31d.html
+主題: Codex 教學
+日期: 2026-12-07
+
+我請三家中小企業記了九週的工時帳本,就想算一件事:導入 AI 輔助開發工具,第幾週開始回本。答案是一家第十一天、一家第六週、一家到第九週結束還是負的。三家的差別…
+
 ### 為什麼是蒙卦，不是乾卦
 
 URL: https://etimmyqq-lab.github.io/articles/2026-12-06-a01f7c52.html
