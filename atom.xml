@@ -4,9 +4,17 @@
   <link href="https://etimmyqq-lab.github.io/atom.xml" rel="self"/>
   <link href="https://etimmyqq-lab.github.io/"/>
   <id>https://etimmyqq-lab.github.io/</id>
-  <updated>2026-12-07T00:33:11.309137+00:00</updated>
+  <updated>2026-12-08T00:33:27.038088+00:00</updated>
   <subtitle>昆廷老師教企業主用AI工具做決策，也拿易經卦牌來問方向。兩件事他一起做了好幾年，客戶說做完之後看事情不一樣了。</subtitle>
   <author><name>昆廷老師</name></author>
+  <entry>
+    <title>判斷自己在線的哪一邊，只要一個問題</title>
+    <link href="https://etimmyqq-lab.github.io/articles/2026-12-08-3c545a65.html"/>
+    <id>https://etimmyqq-lab.github.io/articles/2026-12-08-3c545a65.html</id>
+    <updated>2026-12-08T08:00:00+08:00</updated>
+    <summary>十一月十九號下午在嘉義民雄，一家做農機零件代理加維修的公司，24 個人。我請老闆把過去 12 個月的發票品項調出來，總共 37 條收入。我們花一個半小時把它們歸…</summary>
+    <category term="企業 AI 導入"/>
+  </entry>
   <entry>
     <title>第十一天回本那家,其實最沒代表性</title>
     <link href="https://etimmyqq-lab.github.io/articles/2026-12-07-04daf31d.html"/>
@@ -238,13 +246,5 @@
     <updated>2026-11-08T08:00:00+08:00</updated>
     <summary>五個人的公司導入 Claude Code，合理的起點是一件每週重複、輸入格式固定、現在正由某個人手工在做的檔案工作。不是全公司上線，不是教育訓練，就是一件事。</summary>
     <category term="Claude Code 教學"/>
-  </entry>
-  <entry>
-    <title>我試了三次 Codex，每次都做出不一樣的東西，這樣正常嗎</title>
-    <link href="https://etimmyqq-lab.github.io/articles/2026-11-07-a3b5d244.html"/>
-    <id>https://etimmyqq-lab.github.io/articles/2026-11-07-a3b5d244.html</id>
-    <updated>2026-11-07T08:00:00+08:00</updated>
-    <summary>同一個需求丟給 Codex 跑三次，拿回三個完全不同的做法，這很正常。不是它壞了，是需求只寫了三十幾個字，剩下九成的決策沒人交代，它只能自己補。補的方式每次不同…</summary>
-    <category term="Codex 教學"/>
   </entry>
 </feed>
