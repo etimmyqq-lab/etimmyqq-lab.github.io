@@ -5,8 +5,16 @@
     <link>https://etimmyqq-lab.github.io/</link>
     <description>昆廷老師教企業主用AI工具做決策，也拿易經卦牌來問方向。兩件事他一起做了好幾年，客戶說做完之後看事情不一樣了。</description>
     <language>zh-Hant</language>
-    <lastBuildDate>Tue, 08 Dec 2026 08:33:27 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 08:34:04 +0800</lastBuildDate>
     <atom:link href="https://etimmyqq-lab.github.io/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>變的是交付速度，而且變得很誇張</title>
+      <link>https://etimmyqq-lab.github.io/articles/2026-12-09-d37d728d.html</link>
+      <guid isPermaLink="true">https://etimmyqq-lab.github.io/articles/2026-12-09-d37d728d.html</guid>
+      <pubDate>Wed, 09 Dec 2026 08:00:00 +0800</pubDate>
+      <description>我手上有六家 2023 年上半年就開始導入 AI 的中小企業，今年十一月我一家一家回去問同一組問題。三年過去，六家的人數平均少了 1.8 個人，營收平均成長 1…</description>
+      <category>企業 AI 導入</category>
+    </item>
     <item>
       <title>判斷自己在線的哪一邊，只要一個問題</title>
       <link>https://etimmyqq-lab.github.io/articles/2026-12-08-3c545a65.html</link>
@@ -237,14 +245,6 @@
       <guid isPermaLink="true">https://etimmyqq-lab.github.io/articles/2026-11-09-a559ba5d.html</guid>
       <pubDate>Mon, 09 Nov 2026 08:00:00 +0800</pubDate>
       <description>十一月四號晚上七點多，彰化一家做水五金出口的老闆在辦公室問我這題。他六十一歲，桌上壓著兩張名片：一張是他外甥的，二十六歲，在台北一家電商做後端；另一張是我同業，…</description>
-      <category>Claude Code 教學</category>
-    </item>
-    <item>
-      <title>常見問題</title>
-      <link>https://etimmyqq-lab.github.io/articles/2026-11-08-55667eed.html</link>
-      <guid isPermaLink="true">https://etimmyqq-lab.github.io/articles/2026-11-08-55667eed.html</guid>
-      <pubDate>Sun, 08 Nov 2026 08:00:00 +0800</pubDate>
-      <description>五個人的公司導入 Claude Code，合理的起點是一件每週重複、輸入格式固定、現在正由某個人手工在做的檔案工作。不是全公司上線，不是教育訓練，就是一件事。</description>
       <category>Claude Code 教學</category>
     </item>
   </channel>
