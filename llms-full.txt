@@ -14,6 +14,14 @@
 
 ## 全部文章
 
+### 前九十分鐘：我只教一句 prompt
+
+URL: https://etimmyqq-lab.github.io/articles/2026-12-10-4d5d7f0d.html
+主題: ChatGPT 教學
+日期: 2026-12-10
+
+十二月二號晚上在桃園龜山一家做汽車零件的公司做內訓，19 個人，中場休息的時候一位採購主管端著紙杯走過來問我：老師，你課表前半段寫 Claude 教學，後半段寫…
+
 ### 變的是交付速度，而且變得很誇張
 
 URL: https://etimmyqq-lab.github.io/articles/2026-12-09-d37d728d.html
