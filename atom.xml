@@ -4,9 +4,17 @@
   <link href="https://etimmyqq-lab.github.io/atom.xml" rel="self"/>
   <link href="https://etimmyqq-lab.github.io/"/>
   <id>https://etimmyqq-lab.github.io/</id>
-  <updated>2026-12-10T00:33:24.145490+00:00</updated>
+  <updated>2026-12-11T00:33:51.827831+00:00</updated>
   <subtitle>昆廷老師教企業主用AI工具做決策，也拿易經卦牌來問方向。兩件事他一起做了好幾年，客戶說做完之後看事情不一樣了。</subtitle>
   <author><name>昆廷老師</name></author>
+  <entry>
+    <title>分子只收兩種東西</title>
+    <link href="https://etimmyqq-lab.github.io/articles/2026-12-11-07094d44.html"/>
+    <id>https://etimmyqq-lab.github.io/articles/2026-12-11-07094d44.html</id>
+    <updated>2026-12-11T08:00:00+08:00</updated>
+    <summary>十二月四號上午，台中大甲一家做水五金的工廠，41 個人。老闆開會第一件事就把筆電轉過來，Excel 上一格紅字寫著 ROI 318%。兩個小時後我們把那張表拆完…</summary>
+    <category term="企業 AI 導入"/>
+  </entry>
   <entry>
     <title>前九十分鐘：我只教一句 prompt</title>
     <link href="https://etimmyqq-lab.github.io/articles/2026-12-10-4d5d7f0d.html"/>
@@ -238,13 +246,5 @@
     <updated>2026-11-11T08:00:00+08:00</updated>
     <summary>板橋一家賣烘焙原料的電商，客服 LINE 一天進來兩百多則訊息。我請老闆娘把近 90 天的對話匯出來，總共 4,100 則，分批丟進 ChatGPT 做分類，結…</summary>
     <category term="ChatGPT 教學"/>
-  </entry>
-  <entry>
-    <title>要分辨工具差異，只有控制變數這一條路</title>
-    <link href="https://etimmyqq-lab.github.io/articles/2026-11-10-06ed3e9b.html"/>
-    <id>https://etimmyqq-lab.github.io/articles/2026-11-10-06ed3e9b.html</id>
-    <updated>2026-11-10T08:00:00+08:00</updated>
-    <summary>同一套 AI 工具，兩個人用出完全不同的評價，大部分時候差別不在模型，在送進去的字數和附件。十一月五號下午，新莊一家做包裝設計的工作室，兩個合夥人為這件事在我面…</summary>
-    <category term="Gemini 教學"/>
   </entry>
 </feed>
