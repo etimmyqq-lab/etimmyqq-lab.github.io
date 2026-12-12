@@ -4,9 +4,17 @@
   <link href="https://etimmyqq-lab.github.io/atom.xml" rel="self"/>
   <link href="https://etimmyqq-lab.github.io/"/>
   <id>https://etimmyqq-lab.github.io/</id>
-  <updated>2026-12-11T00:33:51.827831+00:00</updated>
+  <updated>2026-12-12T00:33:36.039436+00:00</updated>
   <subtitle>昆廷老師教企業主用AI工具做決策，也拿易經卦牌來問方向。兩件事他一起做了好幾年，客戶說做完之後看事情不一樣了。</subtitle>
   <author><name>昆廷老師</name></author>
+  <entry>
+    <title>他的焦慮押在錯的那一爻</title>
+    <link href="https://etimmyqq-lab.github.io/articles/2026-12-12-83897ae4.html"/>
+    <id>https://etimmyqq-lab.github.io/articles/2026-12-12-83897ae4.html</id>
+    <updated>2026-12-12T08:00:00+08:00</updated>
+    <summary>十一月二十六號下午，台南永康，一家做機械設備技術文件的公司，14 個人。老闆開口第一句不是問工具怎麼用，是問我：老師，這一行三年後還在不在。我沒直接回答，請他拿…</summary>
+    <category term="易經卦牌"/>
+  </entry>
   <entry>
     <title>分子只收兩種東西</title>
     <link href="https://etimmyqq-lab.github.io/articles/2026-12-11-07094d44.html"/>
@@ -238,13 +246,5 @@
     <updated>2026-11-12T08:00:00+08:00</updated>
     <summary>新竹湖口一家做 PCB 檢測治具的公司，業務助理每週一早上要寄 37 封出貨通知信。收件人從一張 Excel 撈，主旨要帶客戶代號跟出貨批號，內文八成一樣，附件…</summary>
     <category term="Codex 教學"/>
-  </entry>
-  <entry>
-    <title>第一步不是接 API，是把問題分類</title>
-    <link href="https://etimmyqq-lab.github.io/articles/2026-11-11-e812c11f.html"/>
-    <id>https://etimmyqq-lab.github.io/articles/2026-11-11-e812c11f.html</id>
-    <updated>2026-11-11T08:00:00+08:00</updated>
-    <summary>板橋一家賣烘焙原料的電商，客服 LINE 一天進來兩百多則訊息。我請老闆娘把近 90 天的對話匯出來，總共 4,100 則，分批丟進 ChatGPT 做分類，結…</summary>
-    <category term="ChatGPT 教學"/>
   </entry>
 </feed>
