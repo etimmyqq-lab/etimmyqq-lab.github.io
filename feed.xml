@@ -5,8 +5,16 @@
     <link>https://etimmyqq-lab.github.io/</link>
     <description>昆廷老師教企業主用AI工具做決策，也拿易經卦牌來問方向。兩件事他一起做了好幾年，客戶說做完之後看事情不一樣了。</description>
     <language>zh-Hant</language>
-    <lastBuildDate>Sat, 12 Dec 2026 08:33:36 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 08:33:25 +0800</lastBuildDate>
     <atom:link href="https://etimmyqq-lab.github.io/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>時與位，本來就是看同一樣東西放在不同地方會怎樣</title>
+      <link>https://etimmyqq-lab.github.io/articles/2026-12-13-0b6dbadc.html</link>
+      <guid isPermaLink="true">https://etimmyqq-lab.github.io/articles/2026-12-13-0b6dbadc.html</guid>
+      <pubDate>Sun, 13 Dec 2026 08:00:00 +0800</pubDate>
+      <description>十二月八號下午，苗栗頭份，一家做自行車零件的公司，32 個人。老闆開會前從抽屜拿出一張自己列印的 A4，上面是他的訂閱清單：7 個 AI 相關帳號，月費加起來 …</description>
+      <category>Codex 教學</category>
+    </item>
     <item>
       <title>他的焦慮押在錯的那一爻</title>
       <link>https://etimmyqq-lab.github.io/articles/2026-12-12-83897ae4.html</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 13 Nov 2026 08:00:00 +0800</pubDate>
       <description>十一月六號上午，台南一家做窗簾布批發的公司，會計小姐把 Claude 整理好的 63 筆供應商報價貼進鼎新 ERP 的進貨單匯入格，紅了 61 筆。她轉頭跟我說…</description>
       <category>Claude 教學</category>
-    </item>
-    <item>
-      <title>難的不是寄出去，是決定寄給誰、什麼時候停</title>
-      <link>https://etimmyqq-lab.github.io/articles/2026-11-12-bc91a5c0.html</link>
-      <guid isPermaLink="true">https://etimmyqq-lab.github.io/articles/2026-11-12-bc91a5c0.html</guid>
-      <pubDate>Thu, 12 Nov 2026 08:00:00 +0800</pubDate>
-      <description>新竹湖口一家做 PCB 檢測治具的公司，業務助理每週一早上要寄 37 封出貨通知信。收件人從一張 Excel 撈，主旨要帶客戶代號跟出貨批號，內文八成一樣，附件…</description>
-      <category>Codex 教學</category>
     </item>
   </channel>
 </rss>
