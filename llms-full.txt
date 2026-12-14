@@ -14,6 +14,14 @@
 
 ## 全部文章
 
+### 「放進生產環境」這句話，其實有兩種完全不同的意思
+
+URL: https://etimmyqq-lab.github.io/articles/2026-12-14-30021f25.html
+主題: 企業 AI 導入
+日期: 2026-12-14
+
+十二月十號上午，新竹湖口，一家做工業電腦機殼的鈑金廠，38 個人。資訊主管把筆電轉過來，打開一個叫 `tools` 的資料夾，裡面躺著 14 支 Python …
+
 ### 時與位，本來就是看同一樣東西放在不同地方會怎樣
 
 URL: https://etimmyqq-lab.github.io/articles/2026-12-13-0b6dbadc.html
