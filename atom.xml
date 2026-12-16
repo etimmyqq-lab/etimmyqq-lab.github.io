@@ -4,9 +4,17 @@
   <link href="https://etimmyqq-lab.github.io/atom.xml" rel="self"/>
   <link href="https://etimmyqq-lab.github.io/"/>
   <id>https://etimmyqq-lab.github.io/</id>
-  <updated>2026-12-15T00:32:51.133258+00:00</updated>
+  <updated>2026-12-16T00:33:43.395002+00:00</updated>
   <subtitle>昆廷老師教企業主用AI工具做決策，也拿易經卦牌來問方向。兩件事他一起做了好幾年，客戶說做完之後看事情不一樣了。</subtitle>
   <author><name>昆廷老師</name></author>
+  <entry>
+    <title>先決定哪一件事值得每天做一次</title>
+    <link href="https://etimmyqq-lab.github.io/articles/2026-12-16-ee7b0ec8.html"/>
+    <id>https://etimmyqq-lab.github.io/articles/2026-12-16-ee7b0ec8.html</id>
+    <updated>2026-12-16T08:00:00+08:00</updated>
+    <summary>十二月二號上午九點十分，彰化社頭，一家做襪子的廠，26 個人。老闆娘把手機轉過來給我看 LINE 群組，最上面一則是她早上七點五十五分傳的昨日業績表，底下 11…</summary>
+    <category term="Claude Code 教學"/>
+  </entry>
   <entry>
     <title>你拿什麼桶去打水</title>
     <link href="https://etimmyqq-lab.github.io/articles/2026-12-15-eb282be1.html"/>
@@ -238,13 +246,5 @@
     <updated>2026-11-16T08:00:00+08:00</updated>
     <summary>高雄岡山一位做螺絲外銷的二代老闆，去年一年去廟裡擲了十一次筊，問的都是同一件事：要不要在越南設廠。十一次裡七次聖筊。他還是沒去。</summary>
     <category term="中小企業數位轉型"/>
-  </entry>
-  <entry>
-    <title>卦不是答案，是你的立場</title>
-    <link href="https://etimmyqq-lab.github.io/articles/2026-11-15-5965fd67.html"/>
-    <id>https://etimmyqq-lab.github.io/articles/2026-11-15-5965fd67.html</id>
-    <updated>2026-11-15T08:00:00+08:00</updated>
-    <summary>十月二十二號晚上九點多，彰化鹿港一位做衛浴五金代工的二代老闆傳了一張照片給我，是他剛抽到的卦，風山漸，六二動。底下一行字：老師，我把這個丟給 ChatGPT 要…</summary>
-    <category term="易經卦牌"/>
   </entry>
 </feed>
