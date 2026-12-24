@@ -5,8 +5,16 @@
     <link>https://etimmyqq-lab.github.io/</link>
     <description>昆廷老師教企業主用AI工具做決策，也拿易經卦牌來問方向。兩件事他一起做了好幾年，客戶說做完之後看事情不一樣了。</description>
     <language>zh-Hant</language>
-    <lastBuildDate>Wed, 23 Dec 2026 08:33:53 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:33:16 +0800</lastBuildDate>
     <atom:link href="https://etimmyqq-lab.github.io/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>它聽得懂中文，它聽不懂的是「你們廠的那個意思」</title>
+      <link>https://etimmyqq-lab.github.io/articles/2026-12-24-fdd04033.html</link>
+      <guid isPermaLink="true">https://etimmyqq-lab.github.io/articles/2026-12-24-fdd04033.html</guid>
+      <pubDate>Thu, 24 Dec 2026 08:00:00 +0800</pubDate>
+      <description>十二月二十二號下午，彰化和美，一家做織帶的廠，23 個人。老闆娘兼廠務把手機遞過來，螢幕上是她前一晚的對話紀錄，問題只有一行：我們車台的稼動率怎麼算。回了一條公…</description>
+      <category>ChatGPT 教學</category>
+    </item>
     <item>
       <title>沒有實體卡牌，用線上抽卦牌的網站準嗎？</title>
       <link>https://etimmyqq-lab.github.io/articles/2026-12-23-f9041907.html</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 24 Nov 2026 08:00:00 +0800</pubDate>
       <description>十一月十七號上午，新竹湖口一家做進口食品代理的公司，二樓會議室。老闆四十二歲，接班第六年。他把筆電轉過來給我看，螢幕上是他的 AI 對話列表，往下滑了快二十秒才…</description>
       <category>Gemini 教學</category>
-    </item>
-    <item>
-      <title>AI 不會自己醒過來，這是最多人誤會的地方</title>
-      <link>https://etimmyqq-lab.github.io/articles/2026-11-23-82604bae.html</link>
-      <guid isPermaLink="true">https://etimmyqq-lab.github.io/articles/2026-11-23-82604bae.html</guid>
-      <pubDate>Mon, 23 Nov 2026 08:00:00 +0800</pubDate>
-      <description>十一月十八號下午三點，新北樹林一家做紙盒印刷的公司，老闆把筆電轉過來給我看，螢幕上開著三個分頁：紙廠的月報價公告、政府電子採購網的標案搜尋結果、還有他最大客戶的…</description>
-      <category>Claude 教學</category>
     </item>
   </channel>
 </rss>
