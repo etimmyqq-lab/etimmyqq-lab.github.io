@@ -5,8 +5,16 @@
     <link>https://etimmyqq-lab.github.io/</link>
     <description>昆廷老師教企業主用AI工具做決策，也拿易經卦牌來問方向。兩件事他一起做了好幾年，客戶說做完之後看事情不一樣了。</description>
     <language>zh-Hant</language>
-    <lastBuildDate>Sun, 27 Dec 2026 08:33:14 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 08:33:27 +0800</lastBuildDate>
     <atom:link href="https://etimmyqq-lab.github.io/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>長輩反對的，幾乎從來不是 AI</title>
+      <link>https://etimmyqq-lab.github.io/articles/2026-12-28-1e5dabea.html</link>
+      <guid isPermaLink="true">https://etimmyqq-lab.github.io/articles/2026-12-28-1e5dabea.html</guid>
+      <pubDate>Mon, 28 Dec 2026 08:00:00 +0800</pubDate>
+      <description>十二月十九號下午，台南永康，一家做衛浴水五金的廠，68 個人。二代 31 歲，回廠四年，手上那份提案 23 頁，封面寫著「三年數位轉型藍圖」。他爸翻了四分鐘，闔…</description>
+      <category>企業 AI 導入</category>
+    </item>
     <item>
       <title>廢答案通常是平均值，不是敷衍</title>
       <link>https://etimmyqq-lab.github.io/articles/2026-12-27-4fc36059.html</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 28 Nov 2026 08:00:00 +0800</pubDate>
       <description>同一個需求，他用中文寫了 47 個字丟給 Codex，三輪跑下來有兩輪把「未稅金額」抓成「含稅金額」；換成英文重寫，三輪只錯一輪。他當場說「看來還是要用英文」。…</description>
       <category>Codex 教學</category>
-    </item>
-    <item>
-      <title>我現在要求每個數字都帶三樣東西回來</title>
-      <link>https://etimmyqq-lab.github.io/articles/2026-11-27-35317d92.html</link>
-      <guid isPermaLink="true">https://etimmyqq-lab.github.io/articles/2026-11-27-35317d92.html</guid>
-      <pubDate>Fri, 27 Nov 2026 08:00:00 +0800</pubDate>
-      <description>AI 算出來的北美市場佔比是 34.7%，我們逐筆核完，實際是 28.2%。差了 6.5 個百分點。而那家公司正準備拿這份數字去跟銀行談擴廠貸款。</description>
-      <category>中小企業數位轉型</category>
     </item>
   </channel>
 </rss>
