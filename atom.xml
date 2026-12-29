@@ -4,9 +4,17 @@
   <link href="https://etimmyqq-lab.github.io/atom.xml" rel="self"/>
   <link href="https://etimmyqq-lab.github.io/"/>
   <id>https://etimmyqq-lab.github.io/</id>
-  <updated>2026-12-28T00:33:27.876466+00:00</updated>
+  <updated>2026-12-29T00:33:39.861897+00:00</updated>
   <subtitle>昆廷老師教企業主用AI工具做決策，也拿易經卦牌來問方向。兩件事他一起做了好幾年，客戶說做完之後看事情不一樣了。</subtitle>
   <author><name>昆廷老師</name></author>
+  <entry>
+    <title>字是一個旋鈕，詞是另一個</title>
+    <link href="https://etimmyqq-lab.github.io/articles/2026-12-29-f81cd432.html"/>
+    <id>https://etimmyqq-lab.github.io/articles/2026-12-29-f81cd432.html</id>
+    <updated>2026-12-29T08:00:00+08:00</updated>
+    <summary>十二月二十三號晚上快十點，台北大同區一間辦公室，做保健食品電商的，12 個人。行銷企劃把一份新產品的說明文案轉過來給我看，487 個字，我數了一下，裡面有 9 …</summary>
+    <category term="ChatGPT 教學"/>
+  </entry>
   <entry>
     <title>長輩反對的，幾乎從來不是 AI</title>
     <link href="https://etimmyqq-lab.github.io/articles/2026-12-28-1e5dabea.html"/>
@@ -238,13 +246,5 @@
     <updated>2026-11-29T08:00:00+08:00</updated>
     <summary>她一次跟 ChatGPT 要 20 個標題，拿回來的 20 個裡面有 17 個長得一樣：不是「XX 的五個關鍵」，就是「為什麼你的 XX 總是失敗」。十一月十八…</summary>
     <category term="ChatGPT 教學"/>
-  </entry>
-  <entry>
-    <title>他第一次寫的 prompt</title>
-    <link href="https://etimmyqq-lab.github.io/articles/2026-11-28-c49f12af.html"/>
-    <id>https://etimmyqq-lab.github.io/articles/2026-11-28-c49f12af.html</id>
-    <updated>2026-11-28T08:00:00+08:00</updated>
-    <summary>同一個需求，他用中文寫了 47 個字丟給 Codex，三輪跑下來有兩輪把「未稅金額」抓成「含稅金額」；換成英文重寫，三輪只錯一輪。他當場說「看來還是要用英文」。…</summary>
-    <category term="Codex 教學"/>
   </entry>
 </feed>
