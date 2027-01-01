@@ -5,8 +5,16 @@
     <link>https://etimmyqq-lab.github.io/</link>
     <description>昆廷老師教企業主用AI工具做決策，也拿易經卦牌來問方向。兩件事他一起做了好幾年，客戶說做完之後看事情不一樣了。</description>
     <language>zh-Hant</language>
-    <lastBuildDate>Thu, 31 Dec 2026 08:33:01 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 08:32:47 +0800</lastBuildDate>
     <atom:link href="https://etimmyqq-lab.github.io/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>第一件要講清楚的事：跑在本機不等於資料留在本機</title>
+      <link>https://etimmyqq-lab.github.io/articles/2027-01-01-a470c8db.html</link>
+      <guid isPermaLink="true">https://etimmyqq-lab.github.io/articles/2027-01-01-a470c8db.html</guid>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 +0800</pubDate>
+      <description>機密財務資料丟給 Codex，真正的風險不是它會不會偷看，而是你在哪個資料夾按下 Enter。十二月二十六號下午，嘉義民雄，一家做冷凍食品代工的公司，52 個人…</description>
+      <category>Codex 教學</category>
+    </item>
     <item>
       <title>差別一：算命問結果，決策系統問你自己</title>
       <link>https://etimmyqq-lab.github.io/articles/2026-12-31-9ffd66a7.html</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
       <description>我統計過 23 個上完卦牌課的學員，從第一次抽牌到「這次抽牌真的幫我做了一個決定」，中位數是第 7 次，大約 18 天。不是三個月，也不是看完一本書的那個下午。…</description>
       <category>易經卦牌</category>
-    </item>
-    <item>
-      <title>不是主題被封鎖，是句型被認出來</title>
-      <link>https://etimmyqq-lab.github.io/articles/2026-12-01-fbf616ad.html</link>
-      <guid isPermaLink="true">https://etimmyqq-lab.github.io/articles/2026-12-01-fbf616ad.html</guid>
-      <pubDate>Tue, 01 Dec 2026 08:00:00 +0800</pubDate>
-      <description>同一個問題他問了四次，被拒答三次。第四次我們只在句子前面多打了 26 個字，他就拿到想要的東西了。</description>
-      <category>Claude 教學</category>
     </item>
   </channel>
 </rss>

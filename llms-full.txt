@@ -14,6 +14,14 @@
 
 ## 全部文章
 
+### 第一件要講清楚的事：跑在本機不等於資料留在本機
+
+URL: https://etimmyqq-lab.github.io/articles/2027-01-01-a470c8db.html
+主題: Codex 教學
+日期: 2027-01-01
+
+機密財務資料丟給 Codex，真正的風險不是它會不會偷看，而是你在哪個資料夾按下 Enter。十二月二十六號下午，嘉義民雄，一家做冷凍食品代工的公司，52 個人…
+
 ### 差別一：算命問結果，決策系統問你自己
 
 URL: https://etimmyqq-lab.github.io/articles/2026-12-31-9ffd66a7.html
